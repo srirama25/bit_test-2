@@ -1,119 +1,159 @@
-body {
-  background-color: #0d1117;
-  color: aqua;
-  font-style: oblique;
-  margin: 0;
-  text-align: center;
-  font-size: large;
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
 }
 
-header {
-  background-color: brown;
-  padding: 15px;
+body{
+background:#f4f7fb;
+color:#333;
 }
 
-header h1 {
-  margin: 0;
-  color: #58a6ff;
+/* Header */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:#0a66c2;
+color:white;
 }
 
-nav a {
-  color: #e6edf3;
-  text-decoration: none;
-  margin: 0 10px;
-  overflow-x: hidden;
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+font-weight:bold;
 }
 
-nav:hover {
-  color: #58a6ff;
-  transform: scale(1.1);
-  transition: 0.3s;
-  overflow-x: hidden;
+nav a:hover{
+text-decoration:underline;
 }
 
-.myself {
-  padding: 40px 20px;
+/* Hero */
+
+.hero{
+height:350px;
+background:linear-gradient(to right,#0a66c2,#1e90ff);
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
 }
 
-.myself img {
-  width: 160px;
-  border-radius: 50%;
-  border: 3px solid #58a6ff;
-
+.hero-text h2{
+font-size:40px;
+margin-bottom:10px;
 }
 
-.myself img:hover {
-  transform: scale(1.5);
-  transition: 0.3s;
+.hero-text p{
+margin-bottom:20px;
 }
 
-.hero h2 {
-  margin-top: 15px;
+.hero button{
+padding:12px 25px;
+border:none;
+background:white;
+color:#0a66c2;
+font-weight:bold;
+border-radius:5px;
+cursor:pointer;
 }
 
-
-
-.btn {
-
-  background-color: #58a6ff;
-  color: #0d1117;
-  padding: 10px 18px;
-  border-radius: 5px;
-  text-decoration: none;
-  margin-top: 10px;
+.hero button:hover{
+background:#e6f0ff;
 }
 
-.btn:hover {
-  background-color: #79c0ff;
-  transform: scale(1.3);
-  transition: 0.3s;
+/* Doctors */
+
+.doctors{
+padding:60px 50px;
+text-align:center;
 }
 
-.box {
-  background-color: #161b22;
-  margin: 20px auto;
-  padding: 20px;
-  border-radius: 8px;
-  width: 80%;
+.doctor-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
 }
 
-ul {
-  list-style: none;
-  padding: 0;
+.doctor-card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+width:220px;
 }
 
-li {
-  display: inline-block;
-  margin: 6px;
-  background-color: #21262d;
-  padding: 6px 12px;
-  border-radius: 5px;
+.doctor-card h3{
+margin-bottom:10px;
 }
 
-li:hover {
-  background-color: #0d1117;
-  cursor: pointer;
-  transform: scale(1.4);
-  transition: 0.4s;
+.doctor-card button{
+margin-top:10px;
+padding:8px 15px;
+border:none;
+background:#0a66c2;
+color:white;
+border-radius:5px;
+cursor:pointer;
 }
 
-.project {
-  font-size: large;
-  font-style: italic;
-  margin: 10px 0;
-  padding: 10px;
-  background-color: #21262d;
-  border-radius: 5px;
+.doctor-card button:hover{
+background:#084c96;
 }
 
-footer {
+/* Appointment */
 
-  background-color: brown;
-  padding: 15px;
-  color: black;
-  margin-top: 20px;
+.appointment{
+padding:60px;
+background:#eef3fa;
+text-align:center;
 }
 
-.box:hover {
-  background-color: black;
+.appointment form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,select,textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+textarea{
+height:100px;
+resize:none;
+}
+
+form button{
+padding:12px;
+background:#0a66c2;
+border:none;
+color:white;
+font-weight:bold;
+border-radius:5px;
+cursor:pointer;
+}
+
+form button:hover{
+background:#084c96;
+}
+
+/* Footer */
+
+footer{
+background:#0a66c2;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
 }

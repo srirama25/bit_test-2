@@ -1,72 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="port.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Medical Center</title>
+<link rel="stylesheet" href="port.css">
 </head>
+
 <body>
 
-  <header>
-    <h1>My Portfolio</h1>
+<header>
+    <h1>Campus Medical Center</h1>
     <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+        <a href="#">Home</a>
+        <a href="#">Doctors</a>
+        <a href="#">Appointments</a>
+        <a href="#">Contact</a>
     </nav>
-  </header>
+</header>
 
-  <section class="myself">
-    <img src="/arv.jpg" alt="Profile">
-    <h2>Hello, I'm Sriram</h2>
-    <p>A beginner web developer who loves simple and clean designs,and i love to interact with teachers and my mentors who have made a great path for me</p>
-    <a href="#projects" class="btn">View Projects</a>
-  </section>
-
-  <section id="about" class="box">
-    <h3>About Me</h3>
-    <p>I am learning HTML, CSS and JavaScript to build creative and useful web pages.</p>
-  </section>
-
-  <section id="skills" class="box">
-    <h3>Skills</h3>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>Javascript</li>
-      <li>Git</li>
-      <li>C Programming</li>
-      <li>Problem Solving</li>
-      <li>Aptitude</li>
-      
-    </ul>
-  </section>
-
-  <section id="projects" class="box">
-    <h3>Projects</h3>
-    <div class="project">
-      <h4>Simple Website</h4>
-      <p>Developed a responsive image gallery using HTML, CSS Grid, and JavaScript for dynamic filtering.</p>
+<section class="hero">
+    <div class="hero-text">
+        <h2>Your Health, Our Priority</h2>
+        <p>Book appointments easily with the campus medical center.</p>
+        <button>Book Appointment</button>
     </div>
-    <div class="project">
-      <h4>To-Do App</h4>
-      <p>A simple yet functional To-Do list application built with vanilla JavaScript, demonstrating DOM manipulation.</p>
-      <h4>Project related</h4>
-      <p>To Create repositories And Push it to github</p>
+</section>
+
+<section class="doctors">
+    <h2>Our Doctors</h2>
+
+    <div class="doctor-container">
+
+        <div class="doctor-card">
+            <h3>Dr.DHARSAN</h3>
+            <p>General Physician</p>
+            <button>View Profile</button>
+        </div>
+
+        <div class="doctor-card">
+            <h3>Dr.AJAAY </h3>
+            <p>Dermatologist</p>
+            <button>View Profile</button>
+        </div>
+
+        <div class="doctor-card">
+            <h3>Dr.Kumar</h3>
+            <p>Cardiologist</p>
+            <button>View Profile</button>
+        </div>
+
     </div>
-  </section>
+</section>
 
-  <section id="contact" class="box">
-    <h3>Contact</h3>
-    <p>srirama.cs25@bitsathy.ac.in</p>
-    <p>GitHub: <a href="#">@srirama25</a></p>
-  </section>
+<section class="appointment">
+    <h2>Book an Appointment</h2>
 
-  <footer>
-    <p>© 2025 Sriram</p>
-  </footer>
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="date" required>
+
+        <select>
+            <option>Select Doctor</option>
+            <option>Dr. John Smith</option>
+            <option>Dr. Sarah Lee</option>
+            <option>Dr. David Kumar</option>
+        </select>
+
+        <textarea placeholder="Describe your symptoms"></textarea>
+
+        <button type="submit">Submit Appointment</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Campus Medical Center | Health Services</p>
+</footer>
 
 </body>
 </html>
